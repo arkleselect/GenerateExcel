@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modal Customization */
+.no-border-modal .arco-modal-header {
+  border-bottom: none !important;
+}
+
+.no-border-modal .arco-modal-footer {
+  border-top: none !important;
+}

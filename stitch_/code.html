@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html lang="zh"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>数据输入表格</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+    .sticky-cell {
+        position: sticky;
+        left: 0;
+        z-index: 10;
+    }
+    .sticky-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#19e65e",
+            "background-light": "#f6f8f6",
+            "background-dark": "#112116",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col h-screen w-full">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-3 justify-between border-b border-gray-200/80 dark:border-gray-700/80 sticky top-0 z-30">
+<button class="text-gray-700 dark:text-gray-300 flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h1 class="text-gray-900 dark:text-gray-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">数据输入表格</h1>
+<button class="text-gray-700 dark:text-gray-300 flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">more_horiz</span>
+</button>
+</header>
+<!-- Scrollable Table Area -->
+<main class="flex-1 overflow-auto p-4">
+<div class="w-full h-full overflow-auto rounded-lg border border-gray-200 dark:border-gray-700/50 bg-white dark:bg-black/20">
+<table class="min-w-full w-max text-sm text-center border-collapse">
+<thead>
+<tr class="text-gray-500 dark:text-gray-400 font-semibold text-xs">
+<th class="sticky-cell sticky-header bg-background-light dark:bg-background-dark w-12 border-b border-r border-gray-200 dark:border-gray-700/50"></th>
+<th class="sticky-header bg-background-light dark:bg-background-dark p-2 w-28 border-b border-r border-gray-200 dark:border-gray-700/50">A</th>
+<th class="sticky-header bg-background-light dark:bg-background-dark p-2 w-28 border-b border-r border-gray-200 dark:border-gray-700/50">B</th>
+<th class="sticky-header bg-background-light dark:bg-background-dark p-2 w-28 border-b border-r border-gray-200 dark:border-gray-700/50">C</th>
+<th class="sticky-header bg-background-light dark:bg-background-dark p-2 w-28 border-b border-r border-gray-200 dark:border-gray-700/50">D</th>
+<th class="sticky-header bg-background-light dark:bg-background-dark p-2 w-28 border-b border-r border-gray-200 dark:border-gray-700/50">E</th>
+<th class="sticky-header bg-background-light dark:bg-background-dark p-2 w-28 border-b border-gray-200 dark:border-gray-700/50">F</th>
+</tr>
+</thead>
+<tbody class="text-gray-800 dark:text-gray-200">
+<!-- Table Rows: Repeat this block for each row -->
+<tr class="group">
+<td class="sticky-cell bg-background-light dark:bg-background-dark p-2 border-b border-r border-gray-200 dark:border-gray-700/50 text-gray-500 dark:text-gray-400 font-semibold text-xs">1</td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0 relative">
+<input class="w-full h-11 bg-transparent text-center text-red-500 border-2 border-red-400 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-inset" type="text" value="错误数据"/>
+</td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+</tr>
+<tr class="group">
+<td class="sticky-cell bg-background-light dark:bg-background-dark p-2 border-b border-r border-gray-200 dark:border-gray-700/50 text-gray-500 dark:text-gray-400 font-semibold text-xs">2</td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" type="text" value="已输入内容"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+</tr>
+<!-- Repeat rows as needed -->
+<tr :key="i" class="group" v-for="i in 18">
+<td class="sticky-cell bg-background-light dark:bg-background-dark p-2 border-b border-r border-gray-200 dark:border-gray-700/50 text-gray-500 dark:text-gray-400 font-semibold text-xs" v-text="i + 2"></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-r border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+<td class="border-b border-gray-200 dark:border-gray-700/50 p-0"><input class="w-full h-11 bg-transparent text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="点击输入" type="text"/></td>
+</tr>
+</tbody>
+</table>
+</div>
+</main>
+<!-- Bottom Action Bar -->
+<footer class="p-4 pt-2 border-t border-gray-200/80 dark:border-gray-700/80 bg-background-light dark:bg-background-dark">
+<button class="w-full bg-primary text-black dark:text-gray-900 font-bold py-4 px-6 rounded-xl shadow-lg shadow-primary/20 hover:bg-primary/90 focus:outline-none focus:ring-4 focus:ring-primary/40 transition-all duration-300">
+        生成Excel
+      </button>
+</footer>
+</div>
+</body></html>

@@ -1,0 +1,11 @@
+{
+  "appId": "com.mortysmith.generateexcel",
+  "appName": "GenerateExcel",
+  "webDir": "dist",
+  "plugins": {
+    "StatusBar": {
+      "visible": false,
+      "style": "DARK"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "entry": "./dist",
+    "name": "Excel生成器",
+    "splash": "./assets/splash.png",
+    "output": "./",
+    "log": true,
+    "registry": "github",
+    "logo": "./assets/icon.png",
+    "nativePermission": []
+}
